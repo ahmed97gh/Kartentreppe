@@ -1,0 +1,5 @@
+/build/
+/.idea/
+/.gradle/
+/public/
+# contains local package-registry credential - keep out of git
